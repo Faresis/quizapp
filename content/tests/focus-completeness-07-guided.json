@@ -1,0 +1,290 @@
+{
+  "id": "focus-completeness-07-guided",
+  "kind": "exercise",
+  "title": "Session 7 · Complete every part · With checklist",
+  "description": "Ten new typed-response tasks using supplied facts to practice complete instructions.",
+  "revision": 1,
+  "definition": {
+    "title": "Session 7 · Complete every part · With checklist",
+    "domain": "attention_practice",
+    "intent": "training",
+    "instructions": "Before answering, identify every requested part. Enter them, then reread the request and check that each part is present. All information is supplied. Type only the requested words or code in the requested order, separated by spaces. Capitalization does not matter. Example format: green circle. Take a comfortable pace. You may go back to check answers before submitting.",
+    "presentation": {
+      "mode": "one_at_a_time",
+      "navigation": "free"
+    },
+    "timing": {
+      "test_duration_ms": null,
+      "question_duration_ms": null,
+      "pause_policy": "not_allowed"
+    },
+    "retry_policy": {
+      "retries_allowed": false,
+      "max_attempts": 1,
+      "cooldown_seconds": 0,
+      "report_score": "first"
+    },
+    "feedback": {
+      "reveal": "guardian_only"
+    },
+    "questions": [
+      {
+        "id": "labels",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "CARD: Object = lantern. Color = copper. Material = steel. Write the OBJECT, then the MATERIAL. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "lantern steel",
+          "lantern, steel",
+          "lantern,steel",
+          "lantern / steel"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "two_parts"
+        ],
+        "explanation": "The requested fields in order are lantern steel. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "pick-row",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "LIST: tulip — pink; daisy — white; iris — violet. Write the FLOWER that is violet, then its COLOR. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "iris violet",
+          "iris, violet",
+          "iris,violet",
+          "iris / violet"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "two_parts"
+        ],
+        "explanation": "The requested fields in order are iris violet. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "reorder",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "SOURCE WORDS: gentle narrow crisp. Write the FIRST word, then the LAST word. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "gentle crisp",
+          "gentle, crisp",
+          "gentle,crisp",
+          "gentle / crisp"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "order"
+        ],
+        "explanation": "The requested fields in order are gentle crisp. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "all-three",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "CARD: Item = notebook. Cover = dotted. Section = writing. Write the ITEM, COVER and SECTION, in that order. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "notebook dotted writing",
+          "notebook, dotted, writing",
+          "notebook,dotted,writing",
+          "notebook / dotted / writing"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested fields in order are notebook dotted writing. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "two-records",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "RECORDS: Mittens — warm. Fan — cool. Write the COOL object first, then the WARM object. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "fan mittens",
+          "fan, mittens",
+          "fan,mittens",
+          "fan / mittens"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "two_parts"
+        ],
+        "explanation": "The requested fields in order are fan mittens. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "requested-only",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "CARD: Creature = otter. Action = dives. Habitat = river. Write the CREATURE, then its ACTION. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "otter dives",
+          "otter, dives",
+          "otter,dives",
+          "otter / dives"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested fields in order are otter dives. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "copy-code",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "SOURCE: Code = N-68. Label = amber. Write the CODE exactly, then the LABEL. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "N-68 amber"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "preserve_details"
+        ],
+        "explanation": "The requested fields in order are N-68 amber. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "two-conditions",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "LIST: round wooden; flat metal; flat wooden. Write the SHAPE and MATERIAL of the item that is BOTH flat AND wooden. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "flat wooden",
+          "flat, wooden",
+          "flat,wooden",
+          "flat / wooden"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested fields in order are flat wooden. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "two-notes",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "NOTE A: Food = popcorn. NOTE B: Container = tub. Write the FOOD from Note A, then the CONTAINER from Note B. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "popcorn tub",
+          "popcorn, tub",
+          "popcorn,tub",
+          "popcorn / tub"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "combine_sources"
+        ],
+        "explanation": "The requested fields in order are popcorn tub. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "final-parts",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "CARD: Plant = cactus. Location = desert. Color = green. Write the PLANT, LOCATION and COLOR, in that order. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "cactus desert green",
+          "cactus, desert, green",
+          "cactus,desert,green",
+          "cactus / desert / green"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested fields in order are cactus desert green. Review equivalent wording or formatting manually before interpreting an error."
+      }
+    ]
+  }
+}
