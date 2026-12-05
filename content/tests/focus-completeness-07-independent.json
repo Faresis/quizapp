@@ -1,0 +1,290 @@
+{
+  "id": "focus-completeness-07-independent",
+  "kind": "exercise",
+  "title": "Session 7 · Complete every part · Independent application",
+  "description": "Ten new typed-response tasks using supplied facts to practice complete instructions.",
+  "revision": 1,
+  "definition": {
+    "title": "Session 7 · Complete every part · Independent application",
+    "domain": "attention_practice",
+    "intent": "assessment",
+    "instructions": "Read each source and follow its request. Choose your own way to check your response. All information is supplied. Type only the requested words or code in the requested order, separated by spaces. Capitalization does not matter. Example format: green circle. Take a comfortable pace. You may go back to check answers before submitting.",
+    "presentation": {
+      "mode": "one_at_a_time",
+      "navigation": "free"
+    },
+    "timing": {
+      "test_duration_ms": null,
+      "question_duration_ms": null,
+      "pause_policy": "not_allowed"
+    },
+    "retry_policy": {
+      "retries_allowed": false,
+      "max_attempts": 1,
+      "cooldown_seconds": 0,
+      "report_score": "first"
+    },
+    "feedback": {
+      "reveal": "guardian_only"
+    },
+    "questions": [
+      {
+        "id": "labels",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "CARD: Fabric = linen. Pattern = checked. Color = cream. Write the FABRIC, then the PATTERN. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "linen checked",
+          "linen, checked",
+          "linen,checked",
+          "linen / checked"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "two_parts"
+        ],
+        "explanation": "The requested fields in order are linen checked. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "pick-row",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "LIST: hiking — boots; swimming — goggles; baseball — bat. Write the ACTIVITY that uses goggles, then its EQUIPMENT. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "swimming goggles",
+          "swimming, goggles",
+          "swimming,goggles",
+          "swimming / goggles"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "two_parts"
+        ],
+        "explanation": "The requested fields in order are swimming goggles. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "reorder",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "SOURCE WORDS: fresh deep still. Write the FIRST word, then the LAST word. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "fresh still",
+          "fresh, still",
+          "fresh,still",
+          "fresh / still"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "order"
+        ],
+        "explanation": "The requested fields in order are fresh still. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "all-three",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "CARD: Object = paddle. Material = plastic. Location = shed. Write the OBJECT, MATERIAL and LOCATION, in that order. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "paddle plastic shed",
+          "paddle, plastic, shed",
+          "paddle,plastic,shed",
+          "paddle / plastic / shed"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested fields in order are paddle plastic shed. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "two-records",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "RECORDS: Backpack — heavy. Feather — light. Write the LIGHT object first, then the HEAVY object. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "feather backpack",
+          "feather, backpack",
+          "feather,backpack",
+          "feather / backpack"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "two_parts"
+        ],
+        "explanation": "The requested fields in order are feather backpack. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "requested-only",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "CARD: Machine = tractor. Action = pulls. Place = farm. Write the MACHINE, then its ACTION. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "tractor pulls",
+          "tractor, pulls",
+          "tractor,pulls",
+          "tractor / pulls"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested fields in order are tractor pulls. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "copy-code",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "SOURCE: Code = P-34. Label = coral. Write the CODE exactly, then the LABEL. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "P-34 coral"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "preserve_details"
+        ],
+        "explanation": "The requested fields in order are P-34 coral. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "two-conditions",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "LIST: tall spotted; short solid; short spotted. Write the HEIGHT and PATTERN of the item that is BOTH short AND spotted. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "short spotted",
+          "short, spotted",
+          "short,spotted",
+          "short / spotted"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested fields in order are short spotted. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "two-notes",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "NOTE A: Supply = chalk. NOTE B: Container = pouch. Write the SUPPLY from Note A, then the CONTAINER from Note B. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "chalk pouch",
+          "chalk, pouch",
+          "chalk,pouch",
+          "chalk / pouch"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "combine_sources"
+        ],
+        "explanation": "The requested fields in order are chalk pouch. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "final-parts",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "CARD: Activity = picnic. Location = meadow. Season = summer. Write the ACTIVITY, LOCATION and SEASON, in that order. Use only the requested words or code in the requested order, separated by spaces.",
+        "answer_key": [
+          "picnic meadow summer",
+          "picnic, meadow, summer",
+          "picnic,meadow,summer",
+          "picnic / meadow / summer"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested fields in order are picnic meadow summer. Review equivalent wording or formatting manually before interpreting an error."
+      }
+    ]
+  }
+}
