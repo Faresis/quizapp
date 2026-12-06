@@ -1,0 +1,290 @@
+{
+  "id": "focus-completeness-08-independent",
+  "kind": "exercise",
+  "title": "Session 8 · Complete every part · Independent application",
+  "description": "Ten fresh short-answer tasks for completing instructions and selecting supplied information.",
+  "revision": 1,
+  "definition": {
+    "title": "Session 8 · Complete every part · Independent application",
+    "domain": "attention_practice",
+    "intent": "assessment",
+    "instructions": "Read each source and follow its request. Choose your own way to check your response. All information is supplied. Type only the requested words or code in the requested order, separated by spaces. Capitalization does not matter. Example format: green circle. Take a comfortable pace. You may go back to check answers before submitting.",
+    "presentation": {
+      "mode": "one_at_a_time",
+      "navigation": "free"
+    },
+    "timing": {
+      "test_duration_ms": null,
+      "question_duration_ms": null,
+      "pause_policy": "not_allowed"
+    },
+    "retry_policy": {
+      "retries_allowed": false,
+      "max_attempts": 1,
+      "cooldown_seconds": 0,
+      "report_score": "first"
+    },
+    "feedback": {
+      "reveal": "guardian_only"
+    },
+    "questions": [
+      {
+        "id": "labels",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "CARD: Item = blanket. Material = wool. Color = navy. Write the ITEM, then the MATERIAL. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "blanket wool",
+          "blanket, wool",
+          "blanket,wool",
+          "blanket / wool"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "two_parts"
+        ],
+        "explanation": "The requested information in order is blanket wool. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "pick-row",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "LIST: robin — brown; parrot — green; swan — white. Write the BIRD that is brown, then its COLOR. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "robin brown",
+          "robin, brown",
+          "robin,brown",
+          "robin / brown"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "two_parts"
+        ],
+        "explanation": "The requested information in order is robin brown. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "reorder",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "SOURCE WORDS: clear slow warm. Write the LAST word, then the FIRST word. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "warm clear",
+          "warm, clear",
+          "warm,clear",
+          "warm / clear"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "order"
+        ],
+        "explanation": "The requested information in order is warm clear. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "all-three",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "CARD: Object = suitcase. Color = purple. Contents = clothes. Write the OBJECT, COLOR and CONTENTS, in that order. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "suitcase purple clothes",
+          "suitcase, purple, clothes",
+          "suitcase,purple,clothes",
+          "suitcase / purple / clothes"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested information in order is suitcase purple clothes. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "two-records",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "LIST: green rough; black smooth; green smooth. Write the COLOR and TEXTURE of the item that is BOTH green AND rough. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "green rough",
+          "green, rough",
+          "green,rough",
+          "green / rough"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested information in order is green rough. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "requested-only",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "CARD: Animal = falcon. Action = glides. Place = canyon. Write the ANIMAL, then its ACTION. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "falcon glides",
+          "falcon, glides",
+          "falcon,glides",
+          "falcon / glides"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is falcon glides. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "copy-code",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "SOURCE: Code = R-56. Label = indigo. Write the CODE exactly, then the LABEL. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "R-56 indigo"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "preserve_details"
+        ],
+        "explanation": "The requested information in order is R-56 indigo. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "two-conditions",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "LIST: thick stone; thin wood; thick wood. Write the THICKNESS and MATERIAL of the item that is BOTH thick AND wood. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "thick wood",
+          "thick, wood",
+          "thick,wood",
+          "thick / wood"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested information in order is thick wood. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "two-notes",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "NOTE A: Supply = thread. NOTE B: Container = tin. Write the SUPPLY from Note A, then the CONTAINER from Note B. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "thread tin",
+          "thread, tin",
+          "thread,tin",
+          "thread / tin"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "combine_sources"
+        ],
+        "explanation": "The requested information in order is thread tin. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "final-parts",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "CARD: Task = paint. Tool = roller. Surface = wall. Write the TASK, TOOL and SURFACE, in that order. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "paint roller wall",
+          "paint, roller, wall",
+          "paint,roller,wall",
+          "paint / roller / wall"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested information in order is paint roller wall. Review equivalent wording or formatting manually before interpreting an error."
+      }
+    ]
+  }
+}
