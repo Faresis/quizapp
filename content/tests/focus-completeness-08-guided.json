@@ -1,0 +1,290 @@
+{
+  "id": "focus-completeness-08-guided",
+  "kind": "exercise",
+  "title": "Session 8 · Complete every part · With checklist",
+  "description": "Ten fresh short-answer tasks for completing instructions and selecting supplied information.",
+  "revision": 1,
+  "definition": {
+    "title": "Session 8 · Complete every part · With checklist",
+    "domain": "attention_practice",
+    "intent": "training",
+    "instructions": "Before answering, identify every requested part. Enter them, then reread the request and check that each part is present. All information is supplied. Type only the requested words or code in the requested order, separated by spaces. Capitalization does not matter. Example format: green circle. Take a comfortable pace. You may go back to check answers before submitting.",
+    "presentation": {
+      "mode": "one_at_a_time",
+      "navigation": "free"
+    },
+    "timing": {
+      "test_duration_ms": null,
+      "question_duration_ms": null,
+      "pause_policy": "not_allowed"
+    },
+    "retry_policy": {
+      "retries_allowed": false,
+      "max_attempts": 1,
+      "cooldown_seconds": 0,
+      "report_score": "first"
+    },
+    "feedback": {
+      "reveal": "guardian_only"
+    },
+    "questions": [
+      {
+        "id": "labels",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "CARD: Item = compass. Material = brass. Color = gold. Write the ITEM, then the MATERIAL. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "compass brass",
+          "compass, brass",
+          "compass,brass",
+          "compass / brass"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "two_parts"
+        ],
+        "explanation": "The requested information in order is compass brass. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "pick-row",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "LIST: maple — orange; willow — green; birch — yellow. Write the TREE that is yellow, then its COLOR. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "birch yellow",
+          "birch, yellow",
+          "birch,yellow",
+          "birch / yellow"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "two_parts"
+        ],
+        "explanation": "The requested information in order is birch yellow. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "reorder",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "SOURCE WORDS: pale steady swift. Write the LAST word, then the FIRST word. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "swift pale",
+          "swift, pale",
+          "swift,pale",
+          "swift / pale"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "order"
+        ],
+        "explanation": "The requested information in order is swift pale. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "all-three",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "CARD: Object = basket. Material = wicker. Contents = bread. Write the OBJECT, MATERIAL and CONTENTS, in that order. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "basket wicker bread",
+          "basket, wicker, bread",
+          "basket,wicker,bread",
+          "basket / wicker / bread"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested information in order is basket wicker bread. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "two-records",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "LIST: blue striped; red plain; blue plain. Write the COLOR and PATTERN of the item that is BOTH blue AND plain. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "blue plain",
+          "blue, plain",
+          "blue,plain",
+          "blue / plain"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested information in order is blue plain. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "requested-only",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "CARD: Animal = beaver. Action = swims. Place = pond. Write the ANIMAL, then its ACTION. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "beaver swims",
+          "beaver, swims",
+          "beaver,swims",
+          "beaver / swims"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is beaver swims. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "copy-code",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "SOURCE: Code = V-72. Label = emerald. Write the CODE exactly, then the LABEL. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "V-72 emerald"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "preserve_details"
+        ],
+        "explanation": "The requested information in order is V-72 emerald. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "two-conditions",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "LIST: long rubber; short glass; short rubber. Write the LENGTH and MATERIAL of the item that is BOTH short AND rubber. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "short rubber",
+          "short, rubber",
+          "short,rubber",
+          "short / rubber"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested information in order is short rubber. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "two-notes",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "NOTE A: Fruit = grapes. NOTE B: Container = bowl. Write the FRUIT from Note A, then the CONTAINER from Note B. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "grapes bowl",
+          "grapes, bowl",
+          "grapes,bowl",
+          "grapes / bowl"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "combine_sources"
+        ],
+        "explanation": "The requested information in order is grapes bowl. Review equivalent wording or formatting manually before interpreting an error."
+      },
+      {
+        "id": "final-parts",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "CARD: Task = sketch. Tool = pencil. Surface = paper. Write the TASK, TOOL and SURFACE, in that order. Copy the requested source words or code in that order, separated by spaces.",
+        "answer_key": [
+          "sketch pencil paper",
+          "sketch, pencil, paper",
+          "sketch,pencil,paper",
+          "sketch / pencil / paper"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested information in order is sketch pencil paper. Review equivalent wording or formatting manually before interpreting an error."
+      }
+    ]
+  }
+}
