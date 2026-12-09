@@ -1,0 +1,14 @@
+{
+  "id": "focus-transfer-session-09",
+  "kind": "session",
+  "title": "Session 9 · Complete requests in notices and lists",
+  "description": "Twenty fresh tasks applying complete-answer checking to short everyday notices, with all facts supplied.",
+  "revision": 1,
+  "session_kind": "coached",
+  "collect_ratings": true,
+  "instructions": "25 min maximum. Objective 2 min: include every requested part when the information appears in a short notice. Model 3 min on this unscored example: the club meets Monday and requests an eraser; request asks day then item; reply Monday eraser. Identify the requested fields, enter both, then compare with the request. Guided round up to 7 min with its checklist. Independent round up to 8 min without further hints or feedback. Debrief 5 min: ask for a concrete example of checking every part, then ask about unclear wording, help and interruptions. Stop at 25 min and record unfinished work. Keep accuracy, omitted fields, wrong selections, ordering and spelling/formatting issues separate. Review equivalent responses manually before interpreting automated errors. All information remains visible. The changed prose format adds reading demands; a change from earlier card tasks cannot isolate attention or transfer. These two rounds use new content in a fixed order. Inspect novelty before interpreting repeated assignments. This session uses attention_practice in the general runner and is excluded from focus-only monthly summaries.",
+  "rounds": [
+    "focus-transfer-09-guided",
+    "focus-transfer-09-independent"
+  ]
+}
