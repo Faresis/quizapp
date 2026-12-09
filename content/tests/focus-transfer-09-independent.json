@@ -1,0 +1,293 @@
+{
+  "id": "focus-transfer-09-independent",
+  "kind": "exercise",
+  "title": "Session 9 · Notices and lists · Independent application",
+  "description": "Ten fresh typed-response tasks extracting all requested information from short everyday notices.",
+  "revision": 1,
+  "definition": {
+    "title": "Session 9 · Notices and lists · Independent application",
+    "domain": "attention_practice",
+    "intent": "assessment",
+    "instructions": "Read each notice and follow its request. Choose your own way to check your answer. All facts are supplied. Use words from the notice. Type only the requested words in the requested order, separated by spaces. Capitalization does not matter. You may go back to check before submitting. Take a comfortable pace.",
+    "presentation": {
+      "mode": "one_at_a_time",
+      "navigation": "free"
+    },
+    "timing": {
+      "test_duration_ms": null,
+      "question_duration_ms": null,
+      "pause_policy": "not_allowed"
+    },
+    "retry_policy": {
+      "retries_allowed": false,
+      "max_attempts": 1,
+      "cooldown_seconds": 0,
+      "report_score": "first"
+    },
+    "feedback": {
+      "reveal": "guardian_only"
+    },
+    "questions": [
+      {
+        "id": "notice-1",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "The nature club meets on Thursday. Bring binoculars and leave headphones at home. Write the MEETING DAY, then the item to BRING. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "Thursday binoculars",
+          "Thursday, binoculars",
+          "Thursday,binoculars",
+          "Thursday / binoculars"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is Thursday binoculars. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-2",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Available supplies: a thin yellow cord, a thick yellow cord, and a thick black cord. Write the THICKNESS and COLOR of the cord that is both thick and yellow. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "thick yellow",
+          "thick, yellow",
+          "thick,yellow",
+          "thick / yellow"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested information in order is thick yellow. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-3",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "The sign reads: Gather beside the oak. Bring a journal. The swings are closed. Write the MEETING PLACE, then the item to BRING. Use the one-word place name. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "oak journal",
+          "oak, journal",
+          "oak,journal",
+          "oak / journal"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "two_parts"
+        ],
+        "explanation": "The requested information in order is oak journal. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-4",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "A recipe card lists these ingredients in order: rice, peas, corn. Write the LAST ingredient, then the FIRST ingredient. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "corn rice",
+          "corn, rice",
+          "corn,rice",
+          "corn / rice"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "order"
+        ],
+        "explanation": "The requested information in order is corn rice. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-5",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "For the mountain trip, bring gloves. Put them in a pack. The trip is on Saturday. Write the DAY, the item to BRING and its CONTAINER, in that order. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "Saturday gloves pack",
+          "Saturday, gloves, pack",
+          "Saturday,gloves,pack",
+          "Saturday / gloves / pack"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested information in order is Saturday gloves pack. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-6",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Sewing uses a needle. Baking uses a whisk. Gardening uses a spade. Write the ACTIVITY that uses a spade, then its TOOL. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "Gardening spade",
+          "Gardening, spade",
+          "Gardening,spade",
+          "Gardening / spade"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is Gardening spade. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-7",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "The gray drawer is labeled cables. The brown drawer is labeled batteries. Write the COLOR of the batteries drawer, then its LABEL. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "brown batteries",
+          "brown, batteries",
+          "brown,batteries",
+          "brown / batteries"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is brown batteries. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-8",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Choose from a long wool scarf, a short silk scarf, and a long silk scarf. Write the LENGTH and MATERIAL of the scarf that is both long and silk. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "long silk",
+          "long, silk",
+          "long,silk",
+          "long / silk"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested information in order is long silk. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-9",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Packing note: the snack is almonds. A separate note says to use a carton for that snack. Write the SNACK, then its CONTAINER. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "almonds carton",
+          "almonds, carton",
+          "almonds,carton",
+          "almonds / carton"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "combine_sources"
+        ],
+        "explanation": "The requested information in order is almonds carton. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-10",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "At the art workshop, make a mosaic with tiles. Display it in the hallway. Write the ARTWORK, MATERIAL and DISPLAY LOCATION, in that order. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "mosaic tiles hallway",
+          "mosaic, tiles, hallway",
+          "mosaic,tiles,hallway",
+          "mosaic / tiles / hallway"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested information in order is mosaic tiles hallway. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      }
+    ]
+  }
+}
