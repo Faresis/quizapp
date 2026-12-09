@@ -1,0 +1,293 @@
+{
+  "id": "focus-transfer-09-guided",
+  "kind": "exercise",
+  "title": "Session 9 · Notices and lists · With checklist",
+  "description": "Ten fresh typed-response tasks extracting all requested information from short everyday notices.",
+  "revision": 1,
+  "definition": {
+    "title": "Session 9 · Notices and lists · With checklist",
+    "domain": "attention_practice",
+    "intent": "training",
+    "instructions": "Identify every requested part. Enter the information, then compare your response with the request. All facts are supplied. Use words from the notice. Type only the requested words in the requested order, separated by spaces. Capitalization does not matter. You may go back to check before submitting. Take a comfortable pace.",
+    "presentation": {
+      "mode": "one_at_a_time",
+      "navigation": "free"
+    },
+    "timing": {
+      "test_duration_ms": null,
+      "question_duration_ms": null,
+      "pause_policy": "not_allowed"
+    },
+    "retry_policy": {
+      "retries_allowed": false,
+      "max_attempts": 1,
+      "cooldown_seconds": 0,
+      "report_score": "first"
+    },
+    "feedback": {
+      "reveal": "guardian_only"
+    },
+    "questions": [
+      {
+        "id": "notice-1",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "The craft club meets on Tuesday. Bring ribbon and leave scissors at home. Write the MEETING DAY, then the item to BRING. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "Tuesday ribbon",
+          "Tuesday, ribbon",
+          "Tuesday,ribbon",
+          "Tuesday / ribbon"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is Tuesday ribbon. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-2",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Available supplies: a wide red ribbon, a narrow blue ribbon, and a wide blue ribbon. Write the WIDTH and COLOR of the ribbon that is both wide and blue. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "wide blue",
+          "wide, blue",
+          "wide,blue",
+          "wide / blue"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested information in order is wide blue. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-3",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "The sign reads: Gather beside the fountain. Bring a notebook. The benches are closed. Write the MEETING PLACE, then the item to BRING. Use the one-word place name. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "fountain notebook",
+          "fountain, notebook",
+          "fountain,notebook",
+          "fountain / notebook"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "two_parts"
+        ],
+        "explanation": "The requested information in order is fountain notebook. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-4",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "A recipe card lists these ingredients in order: oats, honey, raisins. Write the LAST ingredient, then the FIRST ingredient. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "raisins oats",
+          "raisins, oats",
+          "raisins,oats",
+          "raisins / oats"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "order"
+        ],
+        "explanation": "The requested information in order is raisins oats. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-5",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "For the beach trip, bring sandals. Put them in a tote. The trip is on Friday. Write the DAY, the item to BRING and its CONTAINER, in that order. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "Friday sandals tote",
+          "Friday, sandals, tote",
+          "Friday,sandals,tote",
+          "Friday / sandals / tote"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested information in order is Friday sandals tote. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-6",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Painting uses a sponge. Drawing uses charcoal. Printing uses a stamp. Write the ACTIVITY that uses charcoal, then its TOOL. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "Drawing charcoal",
+          "Drawing, charcoal",
+          "Drawing,charcoal",
+          "Drawing / charcoal"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is Drawing charcoal. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-7",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "The purple folder is labeled poetry. The orange folder is labeled science. Write the COLOR of the science folder, then its LABEL. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "orange science",
+          "orange, science",
+          "orange,science",
+          "orange / science"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is orange science. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-8",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Choose from a small cotton bag, a large canvas bag, and a small canvas bag. Write the SIZE and MATERIAL of the bag that is both small and canvas. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "small canvas",
+          "small, canvas",
+          "small,canvas",
+          "small / canvas"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested information in order is small canvas. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-9",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Packing note: the snack is pretzels. A separate note says to use a jar for that snack. Write the SNACK, then its CONTAINER. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "pretzels jar",
+          "pretzels, jar",
+          "pretzels,jar",
+          "pretzels / jar"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "combine_sources"
+        ],
+        "explanation": "The requested information in order is pretzels jar. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      },
+      {
+        "id": "notice-10",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "At the garden workshop, plant mint in a pot. Keep that pot on the balcony. Write the PLANT, CONTAINER and LOCATION, in that order. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "mint pot balcony",
+          "mint, pot, balcony",
+          "mint,pot,balcony",
+          "mint / pot / balcony"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested information in order is mint pot balcony. Review equivalent wording and spelling or formatting issues manually before interpreting an error."
+      }
+    ]
+  }
+}
