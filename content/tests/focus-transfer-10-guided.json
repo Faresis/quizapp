@@ -1,0 +1,293 @@
+{
+  "id": "focus-transfer-10-guided",
+  "kind": "exercise",
+  "title": "Session 10 · Notices and lists · With checklist",
+  "description": "Ten fresh typed-response tasks extracting all requested information from short everyday notices.",
+  "revision": 1,
+  "definition": {
+    "title": "Session 10 · Notices and lists · With checklist",
+    "domain": "attention_practice",
+    "intent": "training",
+    "instructions": "Identify every requested part. Enter the information, then compare your response with the request. All facts are supplied. Use words from the notice. Type only the requested words in the requested order, separated by spaces. Capitalization does not matter. You may go back to check before submitting. Take a comfortable pace.",
+    "presentation": {
+      "mode": "one_at_a_time",
+      "navigation": "free"
+    },
+    "timing": {
+      "test_duration_ms": null,
+      "question_duration_ms": null,
+      "pause_policy": "not_allowed"
+    },
+    "retry_policy": {
+      "retries_allowed": false,
+      "max_attempts": 1,
+      "cooldown_seconds": 0,
+      "report_score": "first"
+    },
+    "feedback": {
+      "reveal": "guardian_only"
+    },
+    "questions": [
+      {
+        "id": "notice-1",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "The music club meets Wednesday. Bring a tambourine and leave the drum at home. Write the DAY, then the item to BRING. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "Wednesday tambourine",
+          "Wednesday, tambourine",
+          "Wednesday,tambourine",
+          "Wednesday / tambourine"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is Wednesday tambourine. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-2",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Choose from a round tin, a square box, and a round box. Write the SHAPE and OBJECT of the item that is both round and a box. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "round box",
+          "round, box",
+          "round,box",
+          "round / box"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested information in order is round box. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-3",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "The notice says to gather at the waterfall and bring a camera. The bridge is closed. Write the MEETING PLACE, then the item to BRING. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "waterfall camera",
+          "waterfall, camera",
+          "waterfall,camera",
+          "waterfall / camera"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "two_parts"
+        ],
+        "explanation": "The requested information in order is waterfall camera. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-4",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "The packing list reads, in order: shirt, socks, jacket. Write the LAST item, then the FIRST item. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "jacket shirt",
+          "jacket, shirt",
+          "jacket,shirt",
+          "jacket / shirt"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "order"
+        ],
+        "explanation": "The requested information in order is jacket shirt. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-5",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "The trip is Sunday. Bring a towel and put it in a satchel. Write the DAY, ITEM and CONTAINER, in that order. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "Sunday towel satchel",
+          "Sunday, towel, satchel",
+          "Sunday,towel,satchel",
+          "Sunday / towel / satchel"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested information in order is Sunday towel satchel. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-6",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Weaving uses a loom. Cutting uses shears. Measuring uses a tape. Write the ACTIVITY that uses shears, then its TOOL. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "Cutting shears",
+          "Cutting, shears",
+          "Cutting,shears",
+          "Cutting / shears"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is Cutting shears. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-7",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "The aqua binder holds maps. The maroon binder holds recipes. Write the COLOR of the recipes binder, then its CONTENTS. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "maroon recipes",
+          "maroon, recipes",
+          "maroon,recipes",
+          "maroon / recipes"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is maroon recipes. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-8",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Available covers: hard black, soft brown, soft black. Write the TEXTURE and COLOR of the cover that is both soft and black. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "soft black",
+          "soft, black",
+          "soft,black",
+          "soft / black"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested information in order is soft black. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-9",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "One note names the supply as glue. A second note says that supply belongs in a tray. Write the SUPPLY, then its CONTAINER. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "glue tray",
+          "glue, tray",
+          "glue,tray",
+          "glue / tray"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "combine_sources"
+        ],
+        "explanation": "The requested information in order is glue tray. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-10",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "At the workshop, shape clay into a vase. Display the vase on a mantel. Write the MATERIAL, FINISHED OBJECT and DISPLAY LOCATION, in that order. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "clay vase mantel",
+          "clay, vase, mantel",
+          "clay,vase,mantel",
+          "clay / vase / mantel"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested information in order is clay vase mantel. Review equivalent wording and formatting manually before interpreting an error."
+      }
+    ]
+  }
+}
