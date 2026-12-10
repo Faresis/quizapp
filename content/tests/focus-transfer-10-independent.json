@@ -1,0 +1,293 @@
+{
+  "id": "focus-transfer-10-independent",
+  "kind": "exercise",
+  "title": "Session 10 · Notices and lists · Independent application",
+  "description": "Ten fresh typed-response tasks extracting all requested information from short everyday notices.",
+  "revision": 1,
+  "definition": {
+    "title": "Session 10 · Notices and lists · Independent application",
+    "domain": "attention_practice",
+    "intent": "assessment",
+    "instructions": "Read each notice and follow its request. Choose your own way to check your answer. All facts are supplied. Use words from the notice. Type only the requested words in the requested order, separated by spaces. Capitalization does not matter. You may go back to check before submitting. Take a comfortable pace.",
+    "presentation": {
+      "mode": "one_at_a_time",
+      "navigation": "free"
+    },
+    "timing": {
+      "test_duration_ms": null,
+      "question_duration_ms": null,
+      "pause_policy": "not_allowed"
+    },
+    "retry_policy": {
+      "retries_allowed": false,
+      "max_attempts": 1,
+      "cooldown_seconds": 0,
+      "report_score": "first"
+    },
+    "feedback": {
+      "reveal": "guardian_only"
+    },
+    "questions": [
+      {
+        "id": "notice-1",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "The drama club meets Monday. Bring a script and leave the mask at home. Write the DAY, then the item to BRING. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "Monday script",
+          "Monday, script",
+          "Monday,script",
+          "Monday / script"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is Monday script. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-2",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Choose from a striped cup, a plain plate, and a striped plate. Write the PATTERN and OBJECT of the item that is both striped and a plate. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "striped plate",
+          "striped, plate",
+          "striped,plate",
+          "striped / plate"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested information in order is striped plate. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-3",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "The notice says to gather at the gazebo and bring a sketchbook. The stairs are closed. Write the MEETING PLACE, then the item to BRING. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "gazebo sketchbook",
+          "gazebo, sketchbook",
+          "gazebo,sketchbook",
+          "gazebo / sketchbook"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "two_parts"
+        ],
+        "explanation": "The requested information in order is gazebo sketchbook. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-4",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "The packing list reads, in order: soap, comb, shampoo. Write the LAST item, then the FIRST item. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "shampoo soap",
+          "shampoo, soap",
+          "shampoo,soap",
+          "shampoo / soap"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "order"
+        ],
+        "explanation": "The requested information in order is shampoo soap. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-5",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "The trip is Thursday. Bring a cushion and put it in a sack. Write the DAY, ITEM and CONTAINER, in that order. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "Thursday cushion sack",
+          "Thursday, cushion, sack",
+          "Thursday,cushion,sack",
+          "Thursday / cushion / sack"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested information in order is Thursday cushion sack. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-6",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Knitting uses yarn. Sweeping uses a broom. Washing uses detergent. Write the ACTIVITY that uses a broom, then its TOOL. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "Sweeping broom",
+          "Sweeping, broom",
+          "Sweeping,broom",
+          "Sweeping / broom"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is Sweeping broom. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-7",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "The beige crate holds shells. The crimson crate holds stones. Write the COLOR of the shells crate, then its CONTENTS. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "beige shells",
+          "beige, shells",
+          "beige,shells",
+          "beige / shells"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is beige shells. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-8",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Available mats: firm gray, soft white, firm white. Write the TEXTURE and COLOR of the mat that is both firm and white. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "firm white",
+          "firm, white",
+          "firm,white",
+          "firm / white"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested information in order is firm white. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-9",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "One note names the supply as beads. A second note says that supply belongs in a chest. Write the SUPPLY, then its CONTAINER. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "beads chest",
+          "beads, chest",
+          "beads,chest",
+          "beads / chest"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "combine_sources"
+        ],
+        "explanation": "The requested information in order is beads chest. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "notice-10",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "At the workshop, fold paper into a crane. Display the crane on a windowsill. Write the MATERIAL, FINISHED OBJECT and DISPLAY LOCATION, in that order. Copy only the requested words in that order, separated by spaces.",
+        "answer_key": [
+          "paper crane windowsill",
+          "paper, crane, windowsill",
+          "paper,crane,windowsill",
+          "paper / crane / windowsill"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested information in order is paper crane windowsill. Review equivalent wording and formatting manually before interpreting an error."
+      }
+    ]
+  }
+}
