@@ -1,0 +1,14 @@
+{
+  "id": "focus-transfer-session-11",
+  "kind": "session",
+  "title": "Session 11 · Complete every part in detail records",
+  "description": "Twenty fresh focus tasks in labeled records, shown as a whole-round worksheet.",
+  "revision": 1,
+  "session_kind": "coached",
+  "collect_ratings": true,
+  "instructions": "25 min maximum. Primary coaching objective: self-monitoring for complete responses. Objective 2 min: follow every requested field and check for unanswered questions on a whole-round worksheet. Model 3 min using this unscored example: activity = skating; day = Friday; bring = skates. Request asks DAY then BRING; response Friday skates. Guided round up to 7 min with its checklist. Independent round up to 8 min without further hints or answer feedback. Debrief 5 min: ask for a concrete example of checking, then ask about unclear wording, help and interruptions. Stop at 25 min and record unfinished work. After completion, review what was learned, evidence reliability and one roadmap adjustment if warranted. Keep accuracy, omitted fields, wrong selections, order and spelling/formatting issues separate. Review equivalent responses manually. Both rounds use fresh labeled records and all-at-once presentation. This changes content structure and presentation from earlier one-at-a-time notices, so score differences cannot isolate a layout effect or establish broad attention improvement. The guided and independent rounds occur in fixed order; they are practice, not a controlled comparison. Preserve first attempts and mark repeats as previously seen. This session uses attention_practice in the general runner and is excluded from focus-only monthly summaries.",
+  "rounds": [
+    "focus-transfer-11-guided",
+    "focus-transfer-11-independent"
+  ]
+}

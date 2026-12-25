@@ -1,0 +1,293 @@
+{
+  "id": "focus-transfer-11-independent",
+  "kind": "exercise",
+  "title": "Session 11 · Detail records · Independent application",
+  "description": "Ten fresh focus tasks in labeled records, with the whole round visible.",
+  "revision": 1,
+  "definition": {
+    "title": "Session 11 · Detail records · Independent application",
+    "domain": "attention_practice",
+    "intent": "assessment",
+    "instructions": "Read each record and follow its request. Choose your own way to check your answers. All ten questions appear together; scroll to see the whole round. All facts stay visible and are supplied in the question. Copy only the requested words in the requested order, separated by spaces. Capitalization does not matter. Check for unanswered items before submitting. Take a comfortable pace; there is no per-question timer.",
+    "presentation": {
+      "mode": "all_at_once",
+      "navigation": "free"
+    },
+    "timing": {
+      "test_duration_ms": null,
+      "question_duration_ms": null,
+      "pause_policy": "not_allowed"
+    },
+    "retry_policy": {
+      "retries_allowed": false,
+      "max_attempts": 1,
+      "cooldown_seconds": 0,
+      "report_score": "first"
+    },
+    "feedback": {
+      "reveal": "guardian_only"
+    },
+    "questions": [
+      {
+        "id": "record-1",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Club card: day = Tuesday; bring = notebook; leave at home = ruler. Write the DAY, then the item to BRING.",
+        "answer_key": [
+          "Tuesday notebook",
+          "Tuesday, notebook",
+          "Tuesday,notebook",
+          "Tuesday / notebook"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is Tuesday notebook. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-2",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Supply records: A = green hard cover; B = white soft cover; C = green soft cover. Select the cover that is BOTH green and soft. Write its COLOR, then its TEXTURE.",
+        "answer_key": [
+          "green soft",
+          "green, soft",
+          "green,soft",
+          "green / soft"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested information in order is green soft. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-3",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Return label: object = scarf; owner = Leo; container = drawer. Write the OWNER, then the OBJECT.",
+        "answer_key": [
+          "Leo scarf",
+          "Leo, scarf",
+          "Leo,scarf",
+          "Leo / scarf"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "order"
+        ],
+        "explanation": "The requested information in order is Leo scarf. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-4",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Display record: material = fabric; object = flag; location = wall. Write the MATERIAL, OBJECT and LOCATION, in that order.",
+        "answer_key": [
+          "fabric flag wall",
+          "fabric, flag, wall",
+          "fabric,flag,wall",
+          "fabric / flag / wall"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested information in order is fabric flag wall. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-5",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Task list, in order: rinse, dry, pack. Write the LAST task, then the FIRST task.",
+        "answer_key": [
+          "pack rinse",
+          "pack, rinse",
+          "pack,rinse",
+          "pack / rinse"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "order"
+        ],
+        "explanation": "The requested information in order is pack rinse. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-6",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Folder records: silver = poems; brown = photos; pink = labels. For the folder holding photos, write its COLOR, then its CONTENTS.",
+        "answer_key": [
+          "brown photos",
+          "brown, photos",
+          "brown,photos",
+          "brown / photos"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is brown photos. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-7",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Workshop record: activity = painting; tool = brush; container = jar. Write the TOOL, then the CONTAINER.",
+        "answer_key": [
+          "brush jar",
+          "brush, jar",
+          "brush,jar",
+          "brush / jar"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "two_parts"
+        ],
+        "explanation": "The requested information in order is brush jar. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-8",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Animal records: rabbit = hay; robin = worms; panda = bamboo. The selected animal is panda. Write the ANIMAL, then its FOOD.",
+        "answer_key": [
+          "panda bamboo",
+          "panda, bamboo",
+          "panda,bamboo",
+          "panda / bamboo"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is panda bamboo. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-9",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Parcel label: recipient = Eva; contents = socks; wrapping = cloth. Write the RECIPIENT, CONTENTS and WRAPPING, in that order.",
+        "answer_key": [
+          "Eva socks cloth",
+          "Eva, socks, cloth",
+          "Eva,socks,cloth",
+          "Eva / socks / cloth"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested information in order is Eva socks cloth. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-10",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Object records: A = tall clear bottle; B = short dark bottle; C = tall dark bottle. Select the bottle that is BOTH tall and dark. Write its HEIGHT description, then its COLOR description.",
+        "answer_key": [
+          "tall dark",
+          "tall, dark",
+          "tall,dark",
+          "tall / dark"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested information in order is tall dark. Review equivalent wording and formatting manually before interpreting an error."
+      }
+    ]
+  }
+}
