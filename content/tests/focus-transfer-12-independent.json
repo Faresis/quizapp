@@ -1,0 +1,293 @@
+{
+  "id": "focus-transfer-12-independent",
+  "kind": "exercise",
+  "title": "Session 12 · Match each requested detail · Independent application",
+  "description": "Ten fresh focus tasks for matching requested labels to their details in a whole-round worksheet.",
+  "revision": 1,
+  "definition": {
+    "title": "Session 12 · Match each requested detail · Independent application",
+    "domain": "attention_practice",
+    "intent": "assessment",
+    "instructions": "Read each record and follow its request. Choose your own way to check your answers. All ten questions appear together; scroll to see the whole round. All facts stay visible and are supplied in each question. Copy only the requested words in the requested order, separated by spaces. Capitalization does not matter. You may review your answers before submitting. Take a comfortable pace; there is no per-question timer.",
+    "presentation": {
+      "mode": "all_at_once",
+      "navigation": "free"
+    },
+    "timing": {
+      "test_duration_ms": null,
+      "question_duration_ms": null,
+      "pause_policy": "not_allowed"
+    },
+    "retry_policy": {
+      "retries_allowed": false,
+      "max_attempts": 1,
+      "cooldown_seconds": 0,
+      "report_score": "first"
+    },
+    "feedback": {
+      "reveal": "guardian_only"
+    },
+    "questions": [
+      {
+        "id": "detail-1",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Return label: owner = Iris; object = trumpet; container = cupboard. Write the OWNER, then the OBJECT.",
+        "answer_key": [
+          "Iris trumpet",
+          "Iris, trumpet",
+          "Iris,trumpet",
+          "Iris / trumpet"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested details, in order, are Iris trumpet. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "detail-2",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Project record: material = sand; object = tower; location = beach. Write the MATERIAL, OBJECT and LOCATION, in that order.",
+        "answer_key": [
+          "sand tower beach",
+          "sand, tower, beach",
+          "sand,tower,beach",
+          "sand / tower / beach"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested details, in order, are sand tower beach. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "detail-3",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Club card: activity = hiking; day = Sunday; bring = map. Write the DAY, then the item to BRING.",
+        "answer_key": [
+          "Sunday map",
+          "Sunday, map",
+          "Sunday,map",
+          "Sunday / map"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested details, in order, are Sunday map. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "detail-4",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Supply records: A = gold oval button; B = black square button; C = gold square button. Select the button that is BOTH gold and square. Write its COLOR, then its SHAPE.",
+        "answer_key": [
+          "gold square",
+          "gold, square",
+          "gold,square",
+          "gold / square"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested details, in order, are gold square. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "detail-5",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Parcel label: recipient = Max; contents = crayons; wrapping = tissue. Write the RECIPIENT, CONTENTS and WRAPPING, in that order.",
+        "answer_key": [
+          "Max crayons tissue",
+          "Max, crayons, tissue",
+          "Max,crayons,tissue",
+          "Max / crayons / tissue"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested details, in order, are Max crayons tissue. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "detail-6",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Task list, in order: wash, hang, iron. Write the LAST task, then the FIRST task.",
+        "answer_key": [
+          "iron wash",
+          "iron, wash",
+          "iron,wash",
+          "iron / wash"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "order"
+        ],
+        "explanation": "The requested details, in order, are iron wash. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "detail-7",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Return label: owner = Ruby; object = racket; container = locker. Write the OWNER, then the OBJECT.",
+        "answer_key": [
+          "Ruby racket",
+          "Ruby, racket",
+          "Ruby,racket",
+          "Ruby / racket"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested details, in order, are Ruby racket. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "detail-8",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Folder record: color = violet; contents = stamps; location = bookcase. Write the CONTENTS, then the COLOR.",
+        "answer_key": [
+          "stamps violet",
+          "stamps, violet",
+          "stamps,violet",
+          "stamps / violet"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested details, in order, are stamps violet. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "detail-9",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Workshop card: activity = carving; day = Wednesday; bring = soap. Write the ACTIVITY, then the item to BRING.",
+        "answer_key": [
+          "carving soap",
+          "carving, soap",
+          "carving,soap",
+          "carving / soap"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested details, in order, are carving soap. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "detail-10",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Object records: A = wide glass bowl; B = narrow plastic bowl; C = wide plastic bowl. Select the bowl that is BOTH wide and plastic. Write its WIDTH description, then its MATERIAL.",
+        "answer_key": [
+          "wide plastic",
+          "wide, plastic",
+          "wide,plastic",
+          "wide / plastic"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested details, in order, are wide plastic. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      }
+    ]
+  }
+}

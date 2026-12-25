@@ -1,0 +1,14 @@
+{
+  "id": "focus-transfer-session-12",
+  "kind": "session",
+  "title": "Session 12 · Match each answer to the requested detail",
+  "description": "Twenty fresh focus tasks for selecting the requested details and completing every part.",
+  "revision": 1,
+  "session_kind": "coached",
+  "collect_ratings": true,
+  "instructions": "25 min maximum. Primary coaching objective: self-monitoring for the correct requested fields. Objective 2 min: match each answer part to the label requested rather than a nearby detail. Model 3 min on this separate unscored example: owner = Ada; object = drum; container = carton. Request asks OWNER then OBJECT; reply Ada drum. Compare Ada with owner and drum with object. Guided round up to 7 min with its checklist. Independent round up to 8 min without further hints or answer feedback. Debrief 5 min: ask for one concrete example of checking a requested field, then ask about unclear wording, help and interruptions. Stop at 25 min and record unfinished work. After completion, review what was learned, evidence reliability and one roadmap adjustment if warranted. Keep accuracy, missing parts, wrong-field substitutions, order, spelling and formatting separate. Review equivalent responses manually before interpreting automated errors. Both rounds retain labeled records, all-at-once presentation and comfortable timing while adding fresh content and more practice selecting requested fields. One wrong-field substitution does not establish a stable deficit. These rounds occur in fixed order and do not isolate a checklist effect or establish broad attention improvement. Preserve first attempts and mark repeats as previously seen. This session uses attention_practice in the general runner and is excluded from focus-only monthly summaries.",
+  "rounds": [
+    "focus-transfer-12-guided",
+    "focus-transfer-12-independent"
+  ]
+}
