@@ -1,0 +1,293 @@
+{
+  "id": "focus-transfer-11-guided",
+  "kind": "exercise",
+  "title": "Session 11 · Detail records · With checklist",
+  "description": "Ten fresh focus tasks in labeled records, with the whole round visible.",
+  "revision": 1,
+  "definition": {
+    "title": "Session 11 · Detail records · With checklist",
+    "domain": "attention_practice",
+    "intent": "training",
+    "instructions": "Identify every requested part, enter it, then compare your response with the request. All ten questions appear together; scroll to see the whole round. All facts stay visible and are supplied in the question. Copy only the requested words in the requested order, separated by spaces. Capitalization does not matter. Check for unanswered items before submitting. Take a comfortable pace; there is no per-question timer.",
+    "presentation": {
+      "mode": "all_at_once",
+      "navigation": "free"
+    },
+    "timing": {
+      "test_duration_ms": null,
+      "question_duration_ms": null,
+      "pause_policy": "not_allowed"
+    },
+    "retry_policy": {
+      "retries_allowed": false,
+      "max_attempts": 1,
+      "cooldown_seconds": 0,
+      "report_score": "first"
+    },
+    "feedback": {
+      "reveal": "guardian_only"
+    },
+    "questions": [
+      {
+        "id": "record-1",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Trip card: day = Saturday; bring = compass; leave at home = lantern. Write the DAY, then the item to BRING.",
+        "answer_key": [
+          "Saturday compass",
+          "Saturday, compass",
+          "Saturday,compass",
+          "Saturday / compass"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is Saturday compass. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-2",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Supply records: A = blue smooth folder; B = red rough folder; C = blue rough folder. Select the folder that is BOTH blue and rough. Write its COLOR, then its TEXTURE.",
+        "answer_key": [
+          "blue rough",
+          "blue, rough",
+          "blue,rough",
+          "blue / rough"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested information in order is blue rough. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-3",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Return label: object = helmet; owner = Maya; container = basket. Write the OWNER, then the OBJECT.",
+        "answer_key": [
+          "Maya helmet",
+          "Maya, helmet",
+          "Maya,helmet",
+          "Maya / helmet"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "order"
+        ],
+        "explanation": "The requested information in order is Maya helmet. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-4",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Display record: material = wood; object = boat; location = shelf. Write the MATERIAL, OBJECT and LOCATION, in that order.",
+        "answer_key": [
+          "wood boat shelf",
+          "wood, boat, shelf",
+          "wood,boat,shelf",
+          "wood / boat / shelf"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested information in order is wood boat shelf. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-5",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Task list, in order: sweep, water, fold. Write the LAST task, then the FIRST task.",
+        "answer_key": [
+          "fold sweep",
+          "fold, sweep",
+          "fold,sweep",
+          "fold / sweep"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "order"
+        ],
+        "explanation": "The requested information in order is fold sweep. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-6",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Folder records: yellow = drawings; purple = songs; orange = tickets. For the folder holding tickets, write its COLOR, then its CONTENTS.",
+        "answer_key": [
+          "orange tickets",
+          "orange, tickets",
+          "orange,tickets",
+          "orange / tickets"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is orange tickets. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-7",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Workshop record: activity = sewing; tool = needle; container = case. Write the TOOL, then the CONTAINER.",
+        "answer_key": [
+          "needle case",
+          "needle, case",
+          "needle,case",
+          "needle / case"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "two_parts"
+        ],
+        "explanation": "The requested information in order is needle case. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-8",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Plant records: fern = shade; cactus = sun; moss = shade. The selected plant is cactus. Write the PLANT, then its LIGHT condition.",
+        "answer_key": [
+          "cactus sun",
+          "cactus, sun",
+          "cactus,sun",
+          "cactus / sun"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested information in order is cactus sun. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-9",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Parcel label: recipient = Omar; contents = gloves; wrapping = paper. Write the RECIPIENT, CONTENTS and WRAPPING, in that order.",
+        "answer_key": [
+          "Omar gloves paper",
+          "Omar, gloves, paper",
+          "Omar,gloves,paper",
+          "Omar / gloves / paper"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested information in order is Omar gloves paper. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "record-10",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Object records: A = small striped bag; B = large plain bag; C = large striped bag. Select the bag that is BOTH large and plain. Write its SIZE, then its PATTERN.",
+        "answer_key": [
+          "large plain",
+          "large, plain",
+          "large,plain",
+          "large / plain"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested information in order is large plain. Review equivalent wording and formatting manually before interpreting an error."
+      }
+    ]
+  }
+}
