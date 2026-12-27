@@ -1,0 +1,293 @@
+{
+  "id": "focus-transfer-13-independent",
+  "kind": "exercise",
+  "title": "Session 13 · Everyday details · Independent application",
+  "description": "Ten fresh focus tasks for completing requests in everyday notices, tags and plans.",
+  "revision": 1,
+  "definition": {
+    "title": "Session 13 · Everyday details · Independent application",
+    "domain": "attention_practice",
+    "intent": "assessment",
+    "instructions": "Read each notice, tag or plan and follow its request. Choose your own way to check your answers. All ten questions appear together; scroll to see the whole round. All facts stay visible and are supplied in each question. Copy only the requested words in the requested order, separated by spaces. Capitalization does not matter. You may review your answers before submitting. Take a comfortable pace; there is no per-question timer.",
+    "presentation": {
+      "mode": "all_at_once",
+      "navigation": "free"
+    },
+    "timing": {
+      "test_duration_ms": null,
+      "question_duration_ms": null,
+      "pause_policy": "not_allowed"
+    },
+    "retry_policy": {
+      "retries_allowed": false,
+      "max_attempts": 1,
+      "cooldown_seconds": 0,
+      "report_score": "first"
+    },
+    "feedback": {
+      "reveal": "guardian_only"
+    },
+    "questions": [
+      {
+        "id": "everyday-1",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Museum notice: day = Saturday; activity = sketching; bring = pencil. Write the ACTIVITY, then the item to BRING.",
+        "answer_key": [
+          "sketching pencil",
+          "sketching, pencil",
+          "sketching,pencil",
+          "sketching / pencil"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested details, in order, are sketching pencil. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "everyday-2",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Lost-property tag: owner = Tess; object = bracelet; container = envelope. Write the OBJECT, then the OWNER.",
+        "answer_key": [
+          "bracelet Tess",
+          "bracelet, Tess",
+          "bracelet,Tess",
+          "bracelet / Tess"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested details, in order, are bracelet Tess. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "everyday-3",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Beach plan: place = cove; food = crackers; container = backpack. Write the PLACE, FOOD and CONTAINER, in that order.",
+        "answer_key": [
+          "cove crackers backpack",
+          "cove, crackers, backpack",
+          "cove,crackers,backpack",
+          "cove / crackers / backpack"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested details, in order, are cove crackers backpack. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "everyday-4",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Costume choices: A = yellow plain vest; B = blue striped vest; C = yellow striped vest. Choose the vest that is BOTH yellow and striped. Write its COLOR, then its PATTERN.",
+        "answer_key": [
+          "yellow striped",
+          "yellow, striped",
+          "yellow,striped",
+          "yellow / striped"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested details, in order, are yellow striped. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "everyday-5",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Art display: artist = Eli; object = sculpture; location = courtyard. Write the ARTIST, then the OBJECT.",
+        "answer_key": [
+          "Eli sculpture",
+          "Eli, sculpture",
+          "Eli,sculpture",
+          "Eli / sculpture"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested details, in order, are Eli sculpture. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "everyday-6",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Photo checklist, in order: pond, statue, fountain. Write the LAST subject, then the FIRST subject.",
+        "answer_key": [
+          "fountain pond",
+          "fountain, pond",
+          "fountain,pond",
+          "fountain / pond"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "order"
+        ],
+        "explanation": "The requested details, in order, are fountain pond. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "everyday-7",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Garden note: plant = basil; tool = fork; storage = garage. Write the TOOL, then its STORAGE location.",
+        "answer_key": [
+          "fork garage",
+          "fork, garage",
+          "fork,garage",
+          "fork / garage"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested details, in order, are fork garage. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "everyday-8",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Music rehearsal: day = Thursday; instrument = cello; bring = stool. Write the INSTRUMENT, then the DAY.",
+        "answer_key": [
+          "cello Thursday",
+          "cello, Thursday",
+          "cello,Thursday",
+          "cello / Thursday"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "requested_fields"
+        ],
+        "explanation": "The requested details, in order, are cello Thursday. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "everyday-9",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Craft plan: material = leather; object = bookmark; decoration = ribbon. Write the MATERIAL, OBJECT and DECORATION, in that order.",
+        "answer_key": [
+          "leather bookmark ribbon",
+          "leather, bookmark, ribbon",
+          "leather,bookmark,ribbon",
+          "leather / bookmark / ribbon"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "three_parts"
+        ],
+        "explanation": "The requested details, in order, are leather bookmark ribbon. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      },
+      {
+        "id": "everyday-10",
+        "type": "free_text_short",
+        "points": 1,
+        "prompt": "Bicycle tags: A = orange folding bicycle; B = white touring bicycle; C = orange touring bicycle. Choose the bicycle that is BOTH orange and touring. Write its TYPE, then its COLOR.",
+        "answer_key": [
+          "touring orange",
+          "touring, orange",
+          "touring,orange",
+          "touring / orange"
+        ],
+        "scoring": {
+          "mode": "normalized",
+          "normalization": {
+            "unicode": "NFC",
+            "case_insensitive": true,
+            "trim": true,
+            "collapse_whitespace": true
+          }
+        },
+        "skill_tags": [
+          "response_completeness",
+          "both_conditions"
+        ],
+        "explanation": "The requested details, in order, are touring orange. Match each word to its requested label. Review equivalent wording and formatting manually before interpreting an error."
+      }
+    ]
+  }
+}
